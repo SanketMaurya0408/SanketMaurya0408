@@ -1,91 +1,37 @@
-<div align="center">
+# Sanket Maurya
 
-# Hi, I'm Sanket Maurya 👋
+**AI & full-stack developer · B.Tech (Computer Science, Machine Learning specialization)** · India
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Machine+Learning+Student;Building+FRIDAY+AI;AI+%7C+Automation+%7C+Python;Turning+Ideas+into+Working+Products" alt="Typing introduction" />
+I build practical AI software: voice assistants that carry out real tasks, recommendation systems built on classical ML, and the web interfaces around them.
 
-<p>
-  <a href="https://www.linkedin.com/in/sanket-maurya-9817a8342/"><img src="https://img.shields.io/badge/LinkedIn-Sanket%20Maurya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:sanketms.0408@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=SanketMaurya0408&style=for-the-badge&color=00b4d8" alt="Profile views" />
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-sanket--verse.vercel.app-0b0e15?style=flat-square&logo=vercel&logoColor=white)](https://sanket-verse.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sanket%20Maurya-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanket-maurya-9817a8342/)
 
-</div>
+Open to AI / machine learning and full-stack engineering roles and internships.
 
-## 👨‍💻 About Me
+## Projects
 
-I am a **B.Tech student specializing in Machine Learning** who enjoys building practical AI products, intelligent assistants, and automation systems.
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**FRIDAY AI**](https://github.com/SanketMaurya0408/friday-ai) | Windows desktop voice assistant on the Gemini Live API. Real-time voice conversation, 20 tools (web search, browser and desktop control, screen understanding, files, reminders, messaging), a multi-step task planner and long-term memory. | Python, Gemini Live API, Tkinter, Playwright, OpenCV |
+| [**CineMatch**](https://github.com/SanketMaurya0408/cinematch-movie-recommender) | Content-based movie recommender. Builds TF-IDF vectors from genres, keywords, cast and director over the TMDB 5000 dataset, ranks titles by cosine similarity and filters by genre. [Live demo](https://cinematch-movie-recommender-f9tyz3tpwyn9e7urghmapk.streamlit.app/) | Python, Streamlit, scikit-learn, pandas |
+| [**Portfolio**](https://github.com/SanketMaurya0408/sanket-portfolio) | Personal site with a live GitHub feed, printable resume and a validated contact API. [sanket-verse.vercel.app](https://sanket-verse.vercel.app) | Next.js 15, TypeScript, Tailwind CSS 4, Framer Motion |
 
-- 🤖 Building **FRIDAY AI**, a voice-first desktop assistant inspired by JARVIS
-- 🧠 Exploring machine learning, AI agents, computer vision, and automation
-- 🛠️ Building AI that executes real tasks instead of producing only chat responses
-- 🔐 Interested in reliable execution, security, useful interfaces, and real-world impact
-- 📍 Based in Uttar Pradesh, India
+## Skills
 
-## 🚀 Featured Project
+| Area | Tools |
+| --- | --- |
+| Languages | Python, TypeScript, JavaScript, Kotlin (learning) |
+| AI / ML | scikit-learn, pandas, NumPy, TF-IDF and similarity ranking, Gemini API, tool-calling agents |
+| Web | React, Next.js, Streamlit, FastAPI |
+| Tools | Git, GitHub, VS Code, Playwright |
 
-<a href="https://github.com/SanketMaurya0408/friday-ai">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SanketMaurya0408&repo=friday-ai&theme=tokyonight&hide_border=true" alt="FRIDAY AI repository card" />
-</a>
+## Currently
 
-### FRIDAY AI
+- Hardening FRIDAY AI: safer configuration handling, cleaner modules, documentation
+- Learning Android development with Kotlin and Jetpack Compose
+- Building end-to-end machine learning projects with deployable demos
 
-A Windows-first, Gemini-powered voice assistant combining:
+## Get in touch
 
-- 🎙️ Real-time voice conversations
-- 🧠 Long-term memory
-- 🌐 Web search and browser automation
-- 📰 Live news and weather
-- 💬 Messaging and reminders
-- ▶️ YouTube control and summarization
-- 🖥️ Desktop and computer control
-- 👁️ Screen understanding
-- 📁 File operations
-- 💻 Coding and development assistance
-
-## 🧰 Technology Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode,opencv&perline=8" alt="Technology icons" />
-
-<br/><br/>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Windows Automation](https://img.shields.io/badge/Windows%20Automation-0078D4?style=flat-square&logo=windows11&logoColor=white)
-
-</div>
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SanketMaurya0408&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Sanket's GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanketMaurya0408&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=SanketMaurya0408&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
-
-## 🎯 Current Goals
-
-- Turn FRIDAY AI into a secure, modular, production-quality assistant
-- Build strong end-to-end machine-learning projects
-- Contribute to open-source AI and automation projects
-- Grow into a product-focused AI and machine-learning engineer
-
----
-
-<div align="center">
-
-### “Build useful things. Learn deeply. Improve continuously.”
-
-⭐ Explore my repositories and follow my journey as I build intelligent products from scratch.
-
-</div>
+The fastest route is the contact form on my [portfolio](https://sanket-verse.vercel.app/#contact) or a message on [LinkedIn](https://www.linkedin.com/in/sanket-maurya-9817a8342/).
