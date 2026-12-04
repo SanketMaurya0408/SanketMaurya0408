@@ -28,10 +28,12 @@ Open to AI / machine learning and full-stack engineering roles and internships.
 
 ## Currently
 
-- Hardening FRIDAY AI: safer configuration handling, cleaner modules, documentation
+- Hardening FRIDAY AI: tests and CI, safety checks for commands and file access, cleaner modules, documentation
 - Learning Android development with Kotlin and Jetpack Compose
 - Building end-to-end machine learning projects with deployable demos
 
 ## Get in touch
 
 The fastest route is the contact form on my [portfolio](https://sanket-verse.vercel.app/#contact) or a message on [LinkedIn](https://www.linkedin.com/in/sanket-maurya-9817a8342/).
+
+Email: [sanketms.0408@gmail.com](mailto:sanketms.0408@gmail.com)
